@@ -1,0 +1,3 @@
+Welcome to the Head-First-Design-Patterns wiki!
+
+Making those projects MAVEN friendly would be very helpful.......
